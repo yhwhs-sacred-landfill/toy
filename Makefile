@@ -10,3 +10,7 @@ run:
 
 clean:
 	docker rmi $(PKG)
+
+
+.PHONY: db
+db: ; @cat -- README.md
